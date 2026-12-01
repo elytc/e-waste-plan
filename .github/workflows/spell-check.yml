@@ -28,6 +28,6 @@ jobs:
       # ============================================================
 
       - name: B1) Run spell check
-        uses: streetsidesoftware/cspell-action@v8
+        uses: streetsidesoftware/cspell-action@v9
         with:
           files: "**/*.md"
